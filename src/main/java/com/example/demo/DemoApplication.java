@@ -1,3 +1,4 @@
+cd /root/maven-demo-app
 cat << 'EOF' > src/main/java/com/example/demo/DemoApplication.java
 package com.example.demo;
 
