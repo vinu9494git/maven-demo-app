@@ -1,5 +1,3 @@
-cd /root/maven-demo-app
-cat << 'EOF' > src/main/java/com/example/demo/DemoApplication.java
 package com.example.demo;
 
 import org.springframework.boot.SpringApplication;
@@ -19,4 +17,3 @@ public class DemoApplication {
     return "Maven + Jenkins + EC2 App is LIVE!";
   }
 }
-EOF
